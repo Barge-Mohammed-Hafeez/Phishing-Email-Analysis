@@ -10,3 +10,15 @@ A **phishing email** is a fake message designed to trick you into:
 - Giving personal information (resume, phone number, login credentials, bank details)  
 
 - Downloading harmful attachments
+
+  - Believing false claims (job offer, warnings, urgent alerts)
+
+- Attackers make the email look professional so users trust it.
+
+Phishing = **Deception + Social Engineering**
+
+---
+
+
+Screenshot of the Email Body
+
